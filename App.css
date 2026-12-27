@@ -1,0 +1,156 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #151519;
+  font-family: Arial, sans-serif;
+  color: white;
+}
+
+.app {
+  width: 100%;
+  min-height: 100vh;
+  padding: 15px 20px 30px;
+}
+
+/* Header */
+
+.header {
+  text-align: center;
+  margin-bottom: 22px;
+}
+
+.header h1 {
+  font-size: 42px;
+  font-weight: bold;
+}
+
+.header h1 span {
+  margin-right: 10px;
+}
+
+.header p {
+  font-size: 18px;
+  margin-top: 8px;
+  color: #dddddd;
+}
+
+/* Menu */
+
+.menu-container {
+  position: relative;
+  width: 100%;
+}
+
+.food-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px 16px;
+  max-width: 1100px;
+  margin: auto;
+}
+
+/* Food Card */
+
+.food-card {
+  background: #19191f;
+  border: 2px solid #292932;
+  border-radius: 18px;
+  padding: 13px;
+  text-align: center;
+  transition: 0.3s;
+}
+
+.food-card:hover {
+  transform: translateY(-5px);
+  border-color: #b66aff;
+}
+
+.food-card img {
+  width: 100%;
+  height: 155px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.food-card h3 {
+  font-size: 18px;
+  margin-top: 12px;
+}
+
+.food-card p {
+  color: #bfc0ca;
+  font-size: 15px;
+  margin: 9px 0 14px;
+}
+
+/* Get Button */
+
+.get-button {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  border-radius: 7px;
+  background: #bd75f5;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.get-button:hover {
+  background: #a64be9;
+}
+
+/* Navigation Arrows */
+
+.arrow {
+  position: absolute;
+  top: 48%;
+  z-index: 2;
+  width: 42px;
+  height: 50px;
+  background: rgba(80, 80, 90, 0.65);
+  border: none;
+  color: white;
+  font-size: 25px;
+  cursor: pointer;
+  border-radius: 50%;
+}
+
+.arrow.left {
+  left: 0;
+}
+
+.arrow.right {
+  right: 0;
+}
+
+/* Responsive */
+
+@media (max-width: 768px) {
+  .food-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .header h1 {
+    font-size: 30px;
+  }
+}
+
+@media (max-width: 480px) {
+  .food-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .header h1 {
+    font-size: 25px;
+  }
+
+  .food-card img {
+    height: 190px;
+  }
+}
